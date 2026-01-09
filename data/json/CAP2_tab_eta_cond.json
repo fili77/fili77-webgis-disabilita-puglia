@@ -1,0 +1,47 @@
+[
+  {
+    "CONDIZIONE_SOCIALE": 1,
+    "N": 2044,
+    "ETA_MEDIA": 11.42,
+    "ETA_MEDIANA": 11,
+    "ETA_DS": 3.55,
+    "ETA_MIN": 1,
+    "ETA_MAX": 20
+  },
+  {
+    "CONDIZIONE_SOCIALE": 2,
+    "N": 10675,
+    "ETA_MEDIA": 40.7,
+    "ETA_MEDIANA": 41,
+    "ETA_DS": 13.21,
+    "ETA_MIN": 18,
+    "ETA_MAX": 65
+  },
+  {
+    "CONDIZIONE_SOCIALE": 3,
+    "N": 2812,
+    "ETA_MEDIA": 78.68,
+    "ETA_MEDIANA": 79,
+    "ETA_DS": 7.83,
+    "ETA_MIN": 65,
+    "ETA_MAX": 118
+  },
+  {
+    "CONDIZIONE_SOCIALE": 4,
+    "N": 6409,
+    "ETA_MEDIA": 81.07,
+    "ETA_MEDIANA": 82,
+    "ETA_DS": 7.87,
+    "ETA_MIN": 1,
+    "ETA_MAX": 103
+  },
+  {
+    "CONDIZIONE_SOCIALE": 5,
+    "N": 40,
+    "ETA_MEDIA": 60.75,
+    "ETA_MEDIANA": 62,
+    "ETA_DS": 2.58,
+    "ETA_MIN": 53,
+    "ETA_MAX": 64
+  }
+]

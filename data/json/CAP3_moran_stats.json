@@ -1,0 +1,29 @@
+[
+  {
+    "Variabile": "Tasso Totale",
+    "Moran_I": 0.1308,
+    "Atteso": -0.0076,
+    "Varianza": 0.0044,
+    "Z_score": 2.08,
+    "p_value": 0.0188,
+    "Significativo": "SI"
+  },
+  {
+    "Variabile": "Tasso Domiciliari",
+    "Moran_I": -0.0675,
+    "Atteso": -0.0076,
+    "Varianza": 0.0045,
+    "Z_score": -0.892,
+    "p_value": 0.8138,
+    "Significativo": "NO"
+  },
+  {
+    "Variabile": "Tasso Territoriali",
+    "Moran_I": -0.0147,
+    "Atteso": -0.0076,
+    "Varianza": 0.0035,
+    "Z_score": -0.121,
+    "p_value": 0.548,
+    "Significativo": "NO"
+  }
+]

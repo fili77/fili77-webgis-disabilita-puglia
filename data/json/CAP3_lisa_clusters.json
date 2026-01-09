@@ -1,0 +1,50 @@
+[
+  {
+    "PRO_COM": 75006,
+    "COMUNE": "Aradeo",
+    "PROVINCIA_FRUIZIONE": "LE",
+    "TASSO_TOTALE": 14.2473,
+    "LOCAL_I": 0.8084,
+    "Z_LOCAL_I": 4.2672,
+    "P_VALUE_LISA": 0,
+    "P_VALUE_FDR": 0.0026,
+    "QUADRANTE": "HH",
+    "LISA_LABEL": "Hot Spot (High-High)"
+  },
+  {
+    "PRO_COM": 75053,
+    "COMUNE": "Neviano",
+    "PROVINCIA_FRUIZIONE": "LE",
+    "TASSO_TOTALE": 35.1562,
+    "LOCAL_I": 3.2698,
+    "Z_LOCAL_I": 3.918,
+    "P_VALUE_LISA": 0.0001,
+    "P_VALUE_FDR": 0.0059,
+    "QUADRANTE": "HH",
+    "LISA_LABEL": "Hot Spot (High-High)"
+  },
+  {
+    "PRO_COM": 75030,
+    "COMUNE": "Galatone",
+    "PROVINCIA_FRUIZIONE": "LE",
+    "TASSO_TOTALE": 27.2685,
+    "LOCAL_I": 2.1807,
+    "Z_LOCAL_I": 3.4667,
+    "P_VALUE_LISA": 0.0005,
+    "P_VALUE_FDR": 0.0227,
+    "QUADRANTE": "HH",
+    "LISA_LABEL": "Hot Spot (High-High)"
+  },
+  {
+    "PRO_COM": 75029,
+    "COMUNE": "Galatina",
+    "PROVINCIA_FRUIZIONE": "LE",
+    "TASSO_TOTALE": 6.965,
+    "LOCAL_I": -0.4032,
+    "Z_LOCAL_I": -3.3945,
+    "P_VALUE_LISA": 0.0007,
+    "P_VALUE_FDR": 0.0227,
+    "QUADRANTE": "LH",
+    "LISA_LABEL": "Spatial Outlier (Low-High)"
+  }
+]

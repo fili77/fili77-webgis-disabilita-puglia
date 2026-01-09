@@ -1,0 +1,65 @@
+[
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 2,
+    "WSS": 26076.71,
+    "Silhouette": 0.108,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 3,
+    "WSS": 11796.75,
+    "Silhouette": 0.168,
+    "K_ottimale": "SI"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 4,
+    "WSS": 10188.35,
+    "Silhouette": -0.087,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 5,
+    "WSS": 3670.17,
+    "Silhouette": 0.006,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 6,
+    "WSS": 3551.6,
+    "Silhouette": 0.011,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 7,
+    "WSS": 2538.43,
+    "Silhouette": 0.038,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 8,
+    "WSS": 1801.59,
+    "Silhouette": 0.008,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 9,
+    "WSS": 1568.49,
+    "Silhouette": -0.121,
+    "K_ottimale": "NO"
+  },
+  {
+    "Metodo": "ClustGeo (alpha=0.25)",
+    "K": 10,
+    "WSS": 1129.85,
+    "Silhouette": -0.107,
+    "K_ottimale": "NO"
+  }
+]

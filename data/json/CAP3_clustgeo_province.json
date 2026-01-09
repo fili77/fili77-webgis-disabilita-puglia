@@ -1,0 +1,50 @@
+[
+  {
+    "Provincia": "BA",
+    "Cluster_1": 26,
+    "Cluster_2": 1,
+    "Cluster_3": 0,
+    "Totale": 27,
+    "_row": "BA"
+  },
+  {
+    "Provincia": "BR",
+    "Cluster_1": 10,
+    "Cluster_2": 0,
+    "Cluster_3": 4,
+    "Totale": 14,
+    "_row": "BR"
+  },
+  {
+    "Provincia": "BT",
+    "Cluster_1": 8,
+    "Cluster_2": 0,
+    "Cluster_3": 0,
+    "Totale": 8,
+    "_row": "BT"
+  },
+  {
+    "Provincia": "FG",
+    "Cluster_1": 15,
+    "Cluster_2": 2,
+    "Cluster_3": 0,
+    "Totale": 17,
+    "_row": "FG"
+  },
+  {
+    "Provincia": "LE",
+    "Cluster_1": 1,
+    "Cluster_2": 1,
+    "Cluster_3": 47,
+    "Totale": 49,
+    "_row": "LE"
+  },
+  {
+    "Provincia": "TA",
+    "Cluster_1": 18,
+    "Cluster_2": 0,
+    "Cluster_3": 0,
+    "Totale": 18,
+    "_row": "TA"
+  }
+]

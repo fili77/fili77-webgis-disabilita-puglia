@@ -1,0 +1,68 @@
+[
+  {
+    "provincia": "BA",
+    "n_comuni": 41,
+    "popolazione_totale": 1227330,
+    "n_episodi_totale": 6240,
+    "ias_medio": 44.46,
+    "ilb_medio": 47.4,
+    "gap_medio": 2.95,
+    "n_comuni_T4": 4,
+    "perc_T4": 9.8
+  },
+  {
+    "provincia": "BR",
+    "n_comuni": 20,
+    "popolazione_totale": 380913.6667,
+    "n_episodi_totale": 2239,
+    "ias_medio": 44.21,
+    "ilb_medio": 51.17,
+    "gap_medio": 6.97,
+    "n_comuni_T4": 3,
+    "perc_T4": 15
+  },
+  {
+    "provincia": "BT",
+    "n_comuni": 10,
+    "popolazione_totale": 380405.3333,
+    "n_episodi_totale": 1242,
+    "ias_medio": 45.54,
+    "ilb_medio": 54.46,
+    "gap_medio": 8.92,
+    "n_comuni_T4": 3,
+    "perc_T4": 30
+  },
+  {
+    "provincia": "FG",
+    "n_comuni": 51,
+    "popolazione_totale": 585371.6667,
+    "n_episodi_totale": 3432,
+    "ias_medio": 37.19,
+    "ilb_medio": 62.49,
+    "gap_medio": 25.3,
+    "n_comuni_T4": 25,
+    "perc_T4": 49
+  },
+  {
+    "provincia": "LE",
+    "n_comuni": 94,
+    "popolazione_totale": 770364.6667,
+    "n_episodi_totale": 6027,
+    "ias_medio": 55.23,
+    "ilb_medio": 56.99,
+    "gap_medio": 1.76,
+    "n_comuni_T4": 8,
+    "perc_T4": 8.5
+  },
+  {
+    "provincia": "TA",
+    "n_comuni": 29,
+    "popolazione_totale": 559514,
+    "n_episodi_totale": 2800,
+    "ias_medio": 42.94,
+    "ilb_medio": 50.37,
+    "gap_medio": 7.44,
+    "n_comuni_T4": 9,
+    "perc_T4": 31
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "DBSCAN": "0",
+    "DBSCAN_Label": "Noise",
+    "ClustGeo_1": 0,
+    "ClustGeo_2": 1,
+    "ClustGeo_3": 2
+  },
+  {
+    "DBSCAN": "1",
+    "DBSCAN_Label": "Bassa intensità",
+    "ClustGeo_1": 78,
+    "ClustGeo_2": 0,
+    "ClustGeo_3": 49
+  },
+  {
+    "DBSCAN": "2",
+    "DBSCAN_Label": "Alta intensità",
+    "ClustGeo_1": 0,
+    "ClustGeo_2": 3,
+    "ClustGeo_3": 0
+  }
+]

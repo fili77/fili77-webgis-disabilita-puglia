@@ -1,0 +1,29 @@
+[
+  {
+    "CLUSTER_DBSCAN": 0,
+    "Cluster_Label": "Noise (Outlier)",
+    "N_comuni": 3,
+    "Percentuale": 2.3,
+    "Tasso_totale": 54.65,
+    "Tasso_DOM": 28.69,
+    "Tasso_TER": 25.96
+  },
+  {
+    "CLUSTER_DBSCAN": 1,
+    "Cluster_Label": "Cluster 1 - Bassa intensità",
+    "N_comuni": 127,
+    "Percentuale": 95.5,
+    "Tasso_totale": 8.45,
+    "Tasso_DOM": 4.36,
+    "Tasso_TER": 4.1
+  },
+  {
+    "CLUSTER_DBSCAN": 2,
+    "Cluster_Label": "Cluster 2 - Alta intensità",
+    "N_comuni": 3,
+    "Percentuale": 2.3,
+    "Tasso_totale": 36.88,
+    "Tasso_DOM": 1.99,
+    "Tasso_TER": 34.89
+  }
+]

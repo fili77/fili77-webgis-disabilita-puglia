@@ -1,0 +1,42 @@
+[
+  {
+    "tipologia": "T1",
+    "n_comuni": 71,
+    "percentuale": 29,
+    "ias_medio": 62.24,
+    "ilb_medio": 63.52,
+    "gap_medio": 1.28,
+    "descrizione": "Alta Accessibilità, Alto Bisogno",
+    "priorita": "Media"
+  },
+  {
+    "tipologia": "T2",
+    "n_comuni": 70,
+    "percentuale": 28.6,
+    "ias_medio": 34.97,
+    "ilb_medio": 40.48,
+    "gap_medio": 5.51,
+    "descrizione": "Bassa Accessibilità, Basso Bisogno",
+    "priorita": "Bassa"
+  },
+  {
+    "tipologia": "T3",
+    "n_comuni": 52,
+    "percentuale": 21.2,
+    "ias_medio": 54.78,
+    "ilb_medio": 45.93,
+    "gap_medio": -8.85,
+    "descrizione": "Alta Accessibilità, Basso Bisogno",
+    "priorita": "Minima"
+  },
+  {
+    "tipologia": "T4",
+    "n_comuni": 52,
+    "percentuale": 21.2,
+    "ias_medio": 34.23,
+    "ilb_medio": 72.78,
+    "gap_medio": 38.55,
+    "descrizione": "Bassa Accessibilità, Alto Bisogno",
+    "priorita": "MASSIMA"
+  }
+]

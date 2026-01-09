@@ -1,0 +1,22 @@
+[
+  {
+    "Area": "Resto Puglia",
+    "N_comuni": 84,
+    "Tasso_totale": 7.94,
+    "Tasso_DOM": 3.44,
+    "Tasso_TER": 4.5,
+    "Diff_vs_RestoPuglia": 0,
+    "Diff_DOM": 0,
+    "Diff_TER": 0
+  },
+  {
+    "Area": "Salento (LE)",
+    "N_comuni": 49,
+    "Tasso_totale": 13.9,
+    "Tasso_DOM": 7.28,
+    "Tasso_TER": 6.62,
+    "Diff_vs_RestoPuglia": 75.1,
+    "Diff_DOM": 111.6,
+    "Diff_TER": 47.1
+  }
+]

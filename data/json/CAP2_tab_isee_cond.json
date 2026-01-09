@@ -1,0 +1,227 @@
+[
+  {
+    "FASCIA_ISEE": "1",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 448
+  },
+  {
+    "FASCIA_ISEE": "2",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 635
+  },
+  {
+    "FASCIA_ISEE": "3",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 615
+  },
+  {
+    "FASCIA_ISEE": "4",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 188
+  },
+  {
+    "FASCIA_ISEE": "5",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 84
+  },
+  {
+    "FASCIA_ISEE": "6",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 39
+  },
+  {
+    "FASCIA_ISEE": "7",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 24
+  },
+  {
+    "FASCIA_ISEE": "8",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 7
+  },
+  {
+    "FASCIA_ISEE": "9",
+    "CONDIZIONE_SOCIALE": "1",
+    "FREQUENZA": 4
+  },
+  {
+    "FASCIA_ISEE": "1",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 5874
+  },
+  {
+    "FASCIA_ISEE": "2",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 2408
+  },
+  {
+    "FASCIA_ISEE": "3",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 1657
+  },
+  {
+    "FASCIA_ISEE": "4",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 387
+  },
+  {
+    "FASCIA_ISEE": "5",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 172
+  },
+  {
+    "FASCIA_ISEE": "6",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 82
+  },
+  {
+    "FASCIA_ISEE": "7",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 52
+  },
+  {
+    "FASCIA_ISEE": "8",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 23
+  },
+  {
+    "FASCIA_ISEE": "9",
+    "CONDIZIONE_SOCIALE": "2",
+    "FREQUENZA": 20
+  },
+  {
+    "FASCIA_ISEE": "1",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 269
+  },
+  {
+    "FASCIA_ISEE": "2",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 576
+  },
+  {
+    "FASCIA_ISEE": "3",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 1112
+  },
+  {
+    "FASCIA_ISEE": "4",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 448
+  },
+  {
+    "FASCIA_ISEE": "5",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 206
+  },
+  {
+    "FASCIA_ISEE": "6",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 113
+  },
+  {
+    "FASCIA_ISEE": "7",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 53
+  },
+  {
+    "FASCIA_ISEE": "8",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 25
+  },
+  {
+    "FASCIA_ISEE": "9",
+    "CONDIZIONE_SOCIALE": "3",
+    "FREQUENZA": 10
+  },
+  {
+    "FASCIA_ISEE": "1",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 594
+  },
+  {
+    "FASCIA_ISEE": "2",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 1277
+  },
+  {
+    "FASCIA_ISEE": "3",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 2588
+  },
+  {
+    "FASCIA_ISEE": "4",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 1287
+  },
+  {
+    "FASCIA_ISEE": "5",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 609
+  },
+  {
+    "FASCIA_ISEE": "6",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 34
+  },
+  {
+    "FASCIA_ISEE": "7",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 14
+  },
+  {
+    "FASCIA_ISEE": "8",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 6
+  },
+  {
+    "FASCIA_ISEE": "9",
+    "CONDIZIONE_SOCIALE": "4",
+    "FREQUENZA": 0
+  },
+  {
+    "FASCIA_ISEE": "1",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 18
+  },
+  {
+    "FASCIA_ISEE": "2",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 16
+  },
+  {
+    "FASCIA_ISEE": "3",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 6
+  },
+  {
+    "FASCIA_ISEE": "4",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 0
+  },
+  {
+    "FASCIA_ISEE": "5",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 0
+  },
+  {
+    "FASCIA_ISEE": "6",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 0
+  },
+  {
+    "FASCIA_ISEE": "7",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 0
+  },
+  {
+    "FASCIA_ISEE": "8",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 0
+  },
+  {
+    "FASCIA_ISEE": "9",
+    "CONDIZIONE_SOCIALE": "5",
+    "FREQUENZA": 0
+  }
+]

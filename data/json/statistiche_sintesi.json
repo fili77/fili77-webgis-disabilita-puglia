@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "data_aggiornamento": [
+      "2026-01-07"
+    ],
+    "n_comuni": [
+      245
+    ],
+    "n_episodi_totali": [
+      21980
+    ],
+    "triennio": [
+      "2021-2023"
+    ]
+  },
+  "statistiche_ias": {
+    "media": [
+      46.92
+    ],
+    "mediana": [
+      44.15
+    ],
+    "min": [
+      0
+    ],
+    "max": [
+      100
+    ],
+    "ds": [
+      15.25
+    ]
+  },
+  "statistiche_ilb": {
+    "media": [
+      55.17
+    ],
+    "mediana": [
+      53.54
+    ],
+    "min": [
+      0
+    ],
+    "max": [
+      100
+    ],
+    "ds": [
+      16.18
+    ]
+  },
+  "correlazione_ias_ilb": [
+    0.106
+  ],
+  "comune_max_gap": {
+    "nome": [
+      "Corsano"
+    ],
+    "gap": [
+      36.38
+    ]
+  },
+  "comune_min_gap": {
+    "nome": [
+      "Casalnuovo Monterotaro"
+    ],
+    "gap": [
+      -78.24
+    ]
+  }
+}

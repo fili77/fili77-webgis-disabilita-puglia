@@ -1,0 +1,65 @@
+[
+  {
+    "FASCIA_ISEE": 1,
+    "N": 7203,
+    "VALORE_MEDIO": 5104.29,
+    "VALORE_MEDIANO": 4870.8,
+    "VALORE_DS": 2704.98
+  },
+  {
+    "FASCIA_ISEE": 2,
+    "N": 4912,
+    "VALORE_MEDIO": 3892.41,
+    "VALORE_MEDIANO": 3785.94,
+    "VALORE_DS": 1996.44
+  },
+  {
+    "FASCIA_ISEE": 3,
+    "N": 5978,
+    "VALORE_MEDIO": 3691.71,
+    "VALORE_MEDIANO": 3719.52,
+    "VALORE_DS": 1710.55
+  },
+  {
+    "FASCIA_ISEE": 4,
+    "N": 2310,
+    "VALORE_MEDIO": 3329.33,
+    "VALORE_MEDIANO": 3409.56,
+    "VALORE_DS": 1507.29
+  },
+  {
+    "FASCIA_ISEE": 5,
+    "N": 1071,
+    "VALORE_MEDIO": 2936.45,
+    "VALORE_MEDIANO": 2856.06,
+    "VALORE_DS": 1471.28
+  },
+  {
+    "FASCIA_ISEE": 6,
+    "N": 268,
+    "VALORE_MEDIO": 2311.79,
+    "VALORE_MEDIANO": 2248.93,
+    "VALORE_DS": 1220.81
+  },
+  {
+    "FASCIA_ISEE": 7,
+    "N": 143,
+    "VALORE_MEDIO": 1770.56,
+    "VALORE_MEDIANO": 1636.8,
+    "VALORE_DS": 996.61
+  },
+  {
+    "FASCIA_ISEE": 8,
+    "N": 61,
+    "VALORE_MEDIO": 1569.41,
+    "VALORE_MEDIANO": 1609.92,
+    "VALORE_DS": 881.03
+  },
+  {
+    "FASCIA_ISEE": 9,
+    "N": 34,
+    "VALORE_MEDIO": 738.64,
+    "VALORE_MEDIANO": 557.34,
+    "VALORE_DS": 557.16
+  }
+]

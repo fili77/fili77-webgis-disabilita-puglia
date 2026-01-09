@@ -1,0 +1,26 @@
+[
+  {
+    "CLUSTER_CLUSTGEO": 1,
+    "Cluster_Label": "Bassa intensità",
+    "Priorita": "Alta",
+    "Raccomandazione": "Potenziamento servizi domiciliari e territoriali, analisi barriere accesso",
+    "Intervento_suggerito": "Investimenti infrastrutturali e formazione operatori",
+    "Indicatori_monitoraggio": "Variazione tasso fruizione, tempo attesa, copertura territoriale"
+  },
+  {
+    "CLUSTER_CLUSTGEO": 2,
+    "Cluster_Label": "Alta intensità",
+    "Priorita": "Monitoraggio",
+    "Raccomandazione": "Consolidamento offerta esistente, ottimizzazione risorse",
+    "Intervento_suggerito": "Valutazione efficienza e sostenibilità",
+    "Indicatori_monitoraggio": "Costo per utente, soddisfazione utenza, continuità assistenziale"
+  },
+  {
+    "CLUSTER_CLUSTGEO": 3,
+    "Cluster_Label": "Modello Salento",
+    "Priorita": "Best practice",
+    "Raccomandazione": "Studio e trasferimento buone pratiche verso altre aree",
+    "Intervento_suggerito": "Documentazione modello organizzativo per replicabilità",
+    "Indicatori_monitoraggio": "Diffusione buone pratiche, benchmark con altre aree"
+  }
+]

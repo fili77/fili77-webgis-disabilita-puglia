@@ -1,0 +1,122 @@
+[
+  {
+    "Rank": 1,
+    "eps": 1.4,
+    "minPts": 3,
+    "n_cluster": 2,
+    "n_noise": 3,
+    "perc_noise": 2.3,
+    "silhouette": 0.713,
+    "Ottimale": "SI"
+  },
+  {
+    "Rank": 2,
+    "eps": 1.5,
+    "minPts": 3,
+    "n_cluster": 2,
+    "n_noise": 3,
+    "perc_noise": 2.3,
+    "silhouette": 0.713,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 3,
+    "eps": 1.6,
+    "minPts": 3,
+    "n_cluster": 2,
+    "n_noise": 3,
+    "perc_noise": 2.3,
+    "silhouette": 0.713,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 4,
+    "eps": 0.6,
+    "minPts": 4,
+    "n_cluster": 2,
+    "n_noise": 13,
+    "perc_noise": 9.8,
+    "silhouette": 0.5685,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 5,
+    "eps": 0.5,
+    "minPts": 4,
+    "n_cluster": 2,
+    "n_noise": 15,
+    "perc_noise": 11.3,
+    "silhouette": 0.5614,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 6,
+    "eps": 0.7,
+    "minPts": 5,
+    "n_cluster": 2,
+    "n_noise": 10,
+    "perc_noise": 7.5,
+    "silhouette": 0.5255,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 7,
+    "eps": 0.4,
+    "minPts": 3,
+    "n_cluster": 3,
+    "n_noise": 16,
+    "perc_noise": 12,
+    "silhouette": 0.4874,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 8,
+    "eps": 0.4,
+    "minPts": 4,
+    "n_cluster": 2,
+    "n_noise": 19,
+    "perc_noise": 14.3,
+    "silhouette": 0.4849,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 9,
+    "eps": 0.4,
+    "minPts": 5,
+    "n_cluster": 2,
+    "n_noise": 19,
+    "perc_noise": 14.3,
+    "silhouette": 0.4849,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 10,
+    "eps": 0.3,
+    "minPts": 4,
+    "n_cluster": 2,
+    "n_noise": 27,
+    "perc_noise": 20.3,
+    "silhouette": 0.4779,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 11,
+    "eps": 0.3,
+    "minPts": 3,
+    "n_cluster": 3,
+    "n_noise": 23,
+    "perc_noise": 17.3,
+    "silhouette": 0.476,
+    "Ottimale": "NO"
+  },
+  {
+    "Rank": 12,
+    "eps": 0.3,
+    "minPts": 7,
+    "n_cluster": 2,
+    "n_noise": 31,
+    "perc_noise": 23.3,
+    "silhouette": 0.3652,
+    "Ottimale": "NO"
+  }
+]

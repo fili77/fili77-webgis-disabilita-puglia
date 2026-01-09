@@ -1,0 +1,32 @@
+[
+  {
+    "CLUSTER_CLUSTGEO": 1,
+    "Cluster_Label": "Bassa intensità",
+    "N_comuni": 78,
+    "Media_cluster": 6.65,
+    "Media_regionale": 10.14,
+    "Diff_assoluta": -3.49,
+    "Diff_percentuale": -34.4,
+    "Posizione": "Nettamente sotto media"
+  },
+  {
+    "CLUSTER_CLUSTGEO": 2,
+    "Cluster_Label": "Alta intensità",
+    "N_comuni": 4,
+    "Media_cluster": 47.13,
+    "Media_regionale": 10.14,
+    "Diff_assoluta": 36.99,
+    "Diff_percentuale": 364.8,
+    "Posizione": "Nettamente sopra media"
+  },
+  {
+    "CLUSTER_CLUSTGEO": 3,
+    "Cluster_Label": "Modello Salento",
+    "N_comuni": 51,
+    "Media_cluster": 12.57,
+    "Media_regionale": 10.14,
+    "Diff_assoluta": 2.43,
+    "Diff_percentuale": 24,
+    "Posizione": "Nettamente sopra media"
+  }
+]

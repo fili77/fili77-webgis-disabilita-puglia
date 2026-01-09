@@ -1,0 +1,2236 @@
+{
+  "capitolo": "Capitolo 5 - Analisi Correlazione IAS-ILB",
+  "n_comuni": 245,
+  "cca": {
+    "CV1_r": 0.6858,
+    "CV1_r2": 0.4704,
+    "CV2_r": 0.5065,
+    "CV2_r2": 0.2566,
+    "wilks_lambda": 0.3427,
+    "chi_sq": 255.41,
+    "p_value": "< 0.001"
+  },
+  "bivariate_moran": {
+    "IAS_vs_lagILB": {
+      "I": 0.0643,
+      "p": 0.186
+    },
+    "ILB_vs_lagIAS": {
+      "I": 0.0919,
+      "p": 0.044
+    }
+  },
+  "cluster_totali": {
+    "High_High": 54,
+    "Low_Low": 89,
+    "High_Low": 58,
+    "Low_High": 44
+  },
+  "comuni": [
+    {
+      "comune": "Accadia",
+      "provincia": "FG",
+      "lon": 1030932.8895,
+      "lat": 4578209.8399,
+      "ias": 21.22,
+      "ilb": 96.86,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Alberona",
+      "provincia": "FG",
+      "lon": 1013772.0758,
+      "lat": 4605423.5313,
+      "ias": 20.46,
+      "ilb": 15.71,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Apricena",
+      "provincia": "FG",
+      "lon": 1036767.5519,
+      "lat": 4645180.3829,
+      "ias": 58.99,
+      "ilb": 69.83,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Ascoli Satriano",
+      "provincia": "FG",
+      "lon": 1055624.2591,
+      "lat": 4582062.6545,
+      "ias": 26.9,
+      "ilb": 68.11,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Biccari",
+      "provincia": "FG",
+      "lon": 1019823.6605,
+      "lat": 4604302.316,
+      "ias": 40.68,
+      "ilb": 67.77,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Cagnano Varano",
+      "provincia": "FG",
+      "lon": 1059244.0346,
+      "lat": 4654426.9211,
+      "ias": 32.9,
+      "ilb": 61.19,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Candela",
+      "provincia": "FG",
+      "lon": 1050930.4354,
+      "lat": 4574500.989,
+      "ias": 30,
+      "ilb": 87.43,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Carapelle",
+      "provincia": "FG",
+      "lon": 1060682.9844,
+      "lat": 4600661.3458,
+      "ias": 47.81,
+      "ilb": 49.85,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Carpino",
+      "provincia": "FG",
+      "lon": 1070660.8432,
+      "lat": 4653297.1497,
+      "ias": 41.6,
+      "ilb": 44.82,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Casalnuovo Monterotaro",
+      "provincia": "FG",
+      "lon": 1006027.4951,
+      "lat": 4626198.824,
+      "ias": 21.39,
+      "ilb": 99.63,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Casalvecchio di Puglia",
+      "provincia": "FG",
+      "lon": 1010768.1656,
+      "lat": 4626664.157,
+      "ias": 36.25,
+      "ilb": 75.46,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Castelluccio dei Sauri",
+      "provincia": "FG",
+      "lon": 1043000.3642,
+      "lat": 4592852.0308,
+      "ias": 21.21,
+      "ilb": 57.39,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Castelluccio Valmaggiore",
+      "provincia": "FG",
+      "lon": 1019590.8856,
+      "lat": 4596567.1376,
+      "ias": 30.1,
+      "ilb": 83.22,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Castelnuovo della Daunia",
+      "provincia": "FG",
+      "lon": 1012765.4636,
+      "lat": 4625026.0534,
+      "ias": 38.66,
+      "ilb": 97.32,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Celenza Valfortore",
+      "provincia": "FG",
+      "lon": 1000607.4503,
+      "lat": 4618622.3466,
+      "ias": 45.58,
+      "ilb": 75.01,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Cerignola",
+      "provincia": "FG",
+      "lon": 1076128.2072,
+      "lat": 4592537.8771,
+      "ias": 42.97,
+      "ilb": 37.31,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Chieuti",
+      "provincia": "FG",
+      "lon": 1011572.7471,
+      "lat": 4654759.7371,
+      "ias": 22.95,
+      "ilb": 92.61,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Faeto",
+      "provincia": "FG",
+      "lon": 1015756.423,
+      "lat": 4591686.2921,
+      "ias": 31.49,
+      "ilb": 84.79,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Trepuzzi",
+      "provincia": "LE",
+      "lon": 1270315.1094,
+      "lat": 4514598.83,
+      "ias": 56.65,
+      "ilb": 28.18,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Tricase",
+      "provincia": "LE",
+      "lon": 1300259.2875,
+      "lat": 4463419.9774,
+      "ias": 64.74,
+      "ilb": 62.18,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Tuglie",
+      "provincia": "LE",
+      "lon": 1276117.7403,
+      "lat": 4476176.8217,
+      "ias": 47.49,
+      "ilb": 39.88,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Ugento",
+      "provincia": "LE",
+      "lon": 1283656.7798,
+      "lat": 4458932.2014,
+      "ias": 55.53,
+      "ilb": 59.38,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Uggiano la Chiesa",
+      "provincia": "LE",
+      "lon": 1306435.4586,
+      "lat": 4482929.9334,
+      "ias": 61.96,
+      "ilb": 55.83,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Veglie",
+      "provincia": "LE",
+      "lon": 1258489.7552,
+      "lat": 4504185.1531,
+      "ias": 62.42,
+      "ilb": 55.41,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Vernole",
+      "provincia": "LE",
+      "lon": 1291466.91,
+      "lat": 4505494.2022,
+      "ias": 28.89,
+      "ilb": 38.83,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Zollino",
+      "provincia": "LE",
+      "lon": 1287824.8379,
+      "lat": 4491806.4733,
+      "ias": 33.99,
+      "ilb": 100,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Cassiano",
+      "provincia": "LE",
+      "lon": 1296116.3207,
+      "lat": 4475142.4298,
+      "ias": 57.96,
+      "ilb": 82.22,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Castro",
+      "provincia": "LE",
+      "lon": 1304694.1475,
+      "lat": 4471411.7135,
+      "ias": 54.55,
+      "ilb": 72.5,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Porto Cesareo",
+      "provincia": "LE",
+      "lon": 1251455.9696,
+      "lat": 4497943.6245,
+      "ias": 52.99,
+      "ilb": 55.79,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Presicce-Acquarica",
+      "provincia": "LE",
+      "lon": 1291022.0507,
+      "lat": 4457404.6356,
+      "ias": 62.02,
+      "ilb": 48.88,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Foggia",
+      "provincia": "FG",
+      "lon": 1050006.4578,
+      "lat": 4610374.848,
+      "ias": 56.35,
+      "ilb": 57.02,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Ischitella",
+      "provincia": "FG",
+      "lon": 1067992.1798,
+      "lat": 4660173.4108,
+      "ias": 41.22,
+      "ilb": 47.31,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Lesina",
+      "provincia": "FG",
+      "lon": 1029274.4316,
+      "lat": 4655543.4198,
+      "ias": 38.09,
+      "ilb": 61.68,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Lucera",
+      "provincia": "FG",
+      "lon": 1030300.2124,
+      "lat": 4613502.259,
+      "ias": 57.48,
+      "ilb": 60.15,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Manfredonia",
+      "provincia": "FG",
+      "lon": 1068909.9423,
+      "lat": 4620385.3686,
+      "ias": 61.56,
+      "ilb": 53.4,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Mattinata",
+      "provincia": "FG",
+      "lon": 1088269.6861,
+      "lat": 4644938.6205,
+      "ias": 0,
+      "ilb": 27.22,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Monte Sant'Angelo",
+      "provincia": "FG",
+      "lon": 1077611.4358,
+      "lat": 4644128.1554,
+      "ias": 20.02,
+      "ilb": 79.79,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Motta Montecorvino",
+      "provincia": "FG",
+      "lon": 1009770.104,
+      "lat": 4613280.6117,
+      "ias": 23.49,
+      "ilb": 0,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Orsara di Puglia",
+      "provincia": "FG",
+      "lon": 1026939.6284,
+      "lat": 4590658.0188,
+      "ias": 11.1,
+      "ilb": 50.02,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Orta Nova",
+      "provincia": "FG",
+      "lon": 1062692.056,
+      "lat": 4596278.1696,
+      "ias": 37.57,
+      "ilb": 35.51,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Peschici",
+      "provincia": "FG",
+      "lon": 1083284.8051,
+      "lat": 4663975.6278,
+      "ias": 29.13,
+      "ilb": 27.13,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Poggio Imperiale",
+      "provincia": "FG",
+      "lon": 1029491.1709,
+      "lat": 4651134.7774,
+      "ias": 42.78,
+      "ilb": 76.22,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Rignano Garganico",
+      "provincia": "FG",
+      "lon": 1047972.2285,
+      "lat": 4633192.0772,
+      "ias": 66.39,
+      "ilb": 74.76,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Rocchetta Sant'Antonio",
+      "provincia": "FG",
+      "lon": 1044551.2076,
+      "lat": 4570333.8635,
+      "ias": 39.81,
+      "ilb": 87.15,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Rodi Garganico",
+      "provincia": "FG",
+      "lon": 1070728.1682,
+      "lat": 4664043.3461,
+      "ias": 25.68,
+      "ilb": 64.87,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Roseto Valfortore",
+      "provincia": "FG",
+      "lon": 1011197.0724,
+      "lat": 4596427.593,
+      "ias": 47.15,
+      "ilb": 82.73,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "San Giovanni Rotondo",
+      "provincia": "FG",
+      "lon": 1062192.8843,
+      "lat": 4633645.4011,
+      "ias": 50.96,
+      "ilb": 60.13,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "San Marco in Lamis",
+      "provincia": "FG",
+      "lon": 1054047.829,
+      "lat": 4637914.5863,
+      "ias": 31.81,
+      "ilb": 66.92,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "San Marco la Catola",
+      "provincia": "FG",
+      "lon": 1001566.8826,
+      "lat": 4613866.3569,
+      "ias": 38.84,
+      "ilb": 86.46,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "San Nicandro Garganico",
+      "provincia": "FG",
+      "lon": 1046001.1107,
+      "lat": 4653305.319,
+      "ias": 55.04,
+      "ilb": 49.35,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "San Paolo di Civitate",
+      "provincia": "FG",
+      "lon": 1020439.6896,
+      "lat": 4642448.6365,
+      "ias": 35.76,
+      "ilb": 81.02,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "San Severo",
+      "provincia": "FG",
+      "lon": 1034995.8365,
+      "lat": 4631578.3191,
+      "ias": 56,
+      "ilb": 57.5,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Sant'Agata di Puglia",
+      "provincia": "FG",
+      "lon": 1035871.3294,
+      "lat": 4574597.8638,
+      "ias": 28.42,
+      "ilb": 78.69,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Serracapriola",
+      "provincia": "FG",
+      "lon": 1014086.6706,
+      "lat": 4648354.8723,
+      "ias": 40.62,
+      "ilb": 67.85,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Stornara",
+      "provincia": "FG",
+      "lon": 1067633.2842,
+      "lat": 4593452.1813,
+      "ias": 48.3,
+      "ilb": 57.59,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Stornarella",
+      "provincia": "FG",
+      "lon": 1063218.3551,
+      "lat": 4590128.0077,
+      "ias": 36.95,
+      "ilb": 41.31,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Torremaggiore",
+      "provincia": "FG",
+      "lon": 1019578.5198,
+      "lat": 4631406.6319,
+      "ias": 39.75,
+      "ilb": 69.84,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Troia",
+      "provincia": "FG",
+      "lon": 1032187.849,
+      "lat": 4598885.0564,
+      "ias": 48.07,
+      "ilb": 41.91,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Vico del Gargano",
+      "provincia": "FG",
+      "lon": 1079392.0999,
+      "lat": 4658845.6434,
+      "ias": 49.58,
+      "ilb": 46.68,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Vieste",
+      "provincia": "FG",
+      "lon": 1091264.4752,
+      "lat": 4656787.4441,
+      "ias": 18.82,
+      "ilb": 11.25,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Volturino",
+      "provincia": "FG",
+      "lon": 1014472.336,
+      "lat": 4612017.4189,
+      "ias": 30.44,
+      "ilb": 99.04,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Ordona",
+      "provincia": "FG",
+      "lon": 1054296.0152,
+      "lat": 4594103.0123,
+      "ias": 25.73,
+      "ilb": 77.41,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Zapponeta",
+      "provincia": "FG",
+      "lon": 1076968.989,
+      "lat": 4612477.8287,
+      "ias": 52.48,
+      "ilb": 44.74,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Acquaviva delle Fonti",
+      "provincia": "BA",
+      "lon": 1160953.8277,
+      "lat": 4555282.0576,
+      "ias": 24.21,
+      "ilb": 40,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Adelfia",
+      "provincia": "BA",
+      "lon": 1162277.8243,
+      "lat": 4567751.6943,
+      "ias": 58.96,
+      "ilb": 54.68,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Alberobello",
+      "provincia": "BA",
+      "lon": 1195299.8417,
+      "lat": 4549041.5854,
+      "ias": 44.86,
+      "ilb": 39.7,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Altamura",
+      "provincia": "BA",
+      "lon": 1136602.4707,
+      "lat": 4550712.3513,
+      "ias": 52.27,
+      "ilb": 51.21,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Bari",
+      "provincia": "BA",
+      "lon": 1159092.5582,
+      "lat": 4579967.5252,
+      "ias": 66.27,
+      "ilb": 42.16,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Binetto",
+      "provincia": "BA",
+      "lon": 1147653.7246,
+      "lat": 4568409.5981,
+      "ias": 41,
+      "ilb": 53.37,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Bitetto",
+      "provincia": "BA",
+      "lon": 1152430.0711,
+      "lat": 4572116.6077,
+      "ias": 43.96,
+      "ilb": 33.63,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Bitonto",
+      "provincia": "BA",
+      "lon": 1139915.3546,
+      "lat": 4574119.3869,
+      "ias": 67.22,
+      "ilb": 59.15,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Bitritto",
+      "provincia": "BA",
+      "lon": 1157868.0553,
+      "lat": 4572377.0153,
+      "ias": 43.89,
+      "ilb": 34.32,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Capurso",
+      "provincia": "BA",
+      "lon": 1166283.176,
+      "lat": 4573720.6949,
+      "ias": 62.35,
+      "ilb": 45.97,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Casamassima",
+      "provincia": "BA",
+      "lon": 1167316.8229,
+      "lat": 4563083.162,
+      "ias": 18.82,
+      "ilb": 35.18,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Cassano delle Murge",
+      "provincia": "BA",
+      "lon": 1153188.4583,
+      "lat": 4554591.8603,
+      "ias": 24.71,
+      "ilb": 41.67,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Castellana Grotte",
+      "provincia": "BA",
+      "lon": 1190190.4316,
+      "lat": 4556426.1455,
+      "ias": 41.87,
+      "ilb": 49.37,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Cellamare",
+      "provincia": "BA",
+      "lon": 1167172.2472,
+      "lat": 4571049.3031,
+      "ias": 40.31,
+      "ilb": 38.62,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Conversano",
+      "provincia": "BA",
+      "lon": 1182320.9747,
+      "lat": 4565355.8025,
+      "ias": 31.79,
+      "ilb": 49.36,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Corato",
+      "provincia": "BA",
+      "lon": 1118975.5078,
+      "lat": 4575707.5492,
+      "ias": 40.77,
+      "ilb": 57.18,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Gioia del Colle",
+      "provincia": "BA",
+      "lon": 1167952.4515,
+      "lat": 4544289.4328,
+      "ias": 26.24,
+      "ilb": 39.93,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Giovinazzo",
+      "provincia": "BA",
+      "lon": 1142691.1989,
+      "lat": 4584938.875,
+      "ias": 59.91,
+      "ilb": 67.24,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Gravina in Puglia",
+      "provincia": "BA",
+      "lon": 1121058.4928,
+      "lat": 4547248.9586,
+      "ias": 63.96,
+      "ilb": 49.74,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Grumo Appula",
+      "provincia": "BA",
+      "lon": 1147871.9701,
+      "lat": 4561900.5435,
+      "ias": 43.34,
+      "ilb": 44.07,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Locorotondo",
+      "provincia": "BA",
+      "lon": 1204081.5904,
+      "lat": 4547026.6141,
+      "ias": 55.13,
+      "ilb": 47.34,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Modugno",
+      "provincia": "BA",
+      "lon": 1154171.3419,
+      "lat": 4577350.8104,
+      "ias": 61.64,
+      "ilb": 43.1,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Mola di Bari",
+      "provincia": "BA",
+      "lon": 1179159.7145,
+      "lat": 4574698.6638,
+      "ias": 46.07,
+      "ilb": 52.82,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Molfetta",
+      "provincia": "BA",
+      "lon": 1135151.0894,
+      "lat": 4586772.6712,
+      "ias": 79.09,
+      "ilb": 64.21,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Monopoli",
+      "provincia": "BA",
+      "lon": 1197579.4305,
+      "lat": 4560530.4054,
+      "ias": 35.98,
+      "ilb": 39.25,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Noci",
+      "provincia": "BA",
+      "lon": 1184020.3867,
+      "lat": 4544362.7876,
+      "ias": 36.96,
+      "ilb": 51.02,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Noicattaro",
+      "provincia": "BA",
+      "lon": 1171541.9518,
+      "lat": 4574498.3363,
+      "ias": 41.17,
+      "ilb": 45,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Palo del Colle",
+      "provincia": "BA",
+      "lon": 1143474.0569,
+      "lat": 4571620.6383,
+      "ias": 79.99,
+      "ilb": 57.77,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Poggiorsini",
+      "provincia": "BA",
+      "lon": 1110678.2763,
+      "lat": 4555333.2624,
+      "ias": 40.65,
+      "ilb": 51.72,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Polignano a Mare",
+      "provincia": "BA",
+      "lon": 1189528.9205,
+      "lat": 4568150.085,
+      "ias": 39.2,
+      "ilb": 52.59,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Putignano",
+      "provincia": "BA",
+      "lon": 1182172.5118,
+      "lat": 4552878.4813,
+      "ias": 34.33,
+      "ilb": 38.12,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Rutigliano",
+      "provincia": "BA",
+      "lon": 1173770.9694,
+      "lat": 4568946.5197,
+      "ias": 35.53,
+      "ilb": 40.51,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Ruvo di Puglia",
+      "provincia": "BA",
+      "lon": 1124414.3639,
+      "lat": 4569898.3054,
+      "ias": 27.73,
+      "ilb": 77.22,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Sammichele di Bari",
+      "provincia": "BA",
+      "lon": 1170194.9929,
+      "lat": 4555266.042,
+      "ias": 32.41,
+      "ilb": 43.3,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Sannicandro di Bari",
+      "provincia": "BA",
+      "lon": 1155525.1023,
+      "lat": 4565469.7586,
+      "ias": 34.56,
+      "ilb": 31.58,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Santeramo in Colle",
+      "provincia": "BA",
+      "lon": 1153810.9602,
+      "lat": 4543373.8687,
+      "ias": 37.67,
+      "ilb": 36.62,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Terlizzi",
+      "provincia": "BA",
+      "lon": 1134046.2871,
+      "lat": 4578857.3402,
+      "ias": 45.36,
+      "ilb": 52.95,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Toritto",
+      "provincia": "BA",
+      "lon": 1141160.1095,
+      "lat": 4563843.9633,
+      "ias": 38.13,
+      "ilb": 55.82,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Triggiano",
+      "provincia": "BA",
+      "lon": 1167885.3187,
+      "lat": 4577195.8918,
+      "ias": 67.07,
+      "ilb": 46.84,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Turi",
+      "provincia": "BA",
+      "lon": 1174958.0001,
+      "lat": 4559507.9939,
+      "ias": 18.7,
+      "ilb": 35.69,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Valenzano",
+      "provincia": "BA",
+      "lon": 1163222.3637,
+      "lat": 4572749.7398,
+      "ias": 38.72,
+      "ilb": 53.54,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Avetrana",
+      "provincia": "TA",
+      "lon": 1242998.321,
+      "lat": 4503966.8681,
+      "ias": 36.79,
+      "ilb": 55.19,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Carosino",
+      "provincia": "TA",
+      "lon": 1213295.8215,
+      "lat": 4514225.7243,
+      "ias": 50.77,
+      "ilb": 47.93,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Castellaneta",
+      "provincia": "TA",
+      "lon": 1168592.6413,
+      "lat": 4522535.2856,
+      "ias": 39.47,
+      "ilb": 35.05,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Crispiano",
+      "provincia": "TA",
+      "lon": 1198769.1266,
+      "lat": 4527874.9158,
+      "ias": 41.67,
+      "ilb": 47.33,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Faggiano",
+      "provincia": "TA",
+      "lon": 1211329.4146,
+      "lat": 4507546.2563,
+      "ias": 42.61,
+      "ilb": 56.14,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Fragagnano",
+      "provincia": "TA",
+      "lon": 1219564.9461,
+      "lat": 4510202.2726,
+      "ias": 41.58,
+      "ilb": 41.29,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Ginosa",
+      "provincia": "TA",
+      "lon": 1161058.1974,
+      "lat": 4513098.8598,
+      "ias": 67.17,
+      "ilb": 53.77,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Grottaglie",
+      "provincia": "TA",
+      "lon": 1212938.4024,
+      "lat": 4521550.5007,
+      "ias": 39.12,
+      "ilb": 40.55,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Laterza",
+      "provincia": "TA",
+      "lon": 1158588.5613,
+      "lat": 4528668.1164,
+      "ias": 66.12,
+      "ilb": 42.15,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Leporano",
+      "provincia": "TA",
+      "lon": 1206420.875,
+      "lat": 4503529.1919,
+      "ias": 41.26,
+      "ilb": 52.68,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Lizzano",
+      "provincia": "TA",
+      "lon": 1217873.4335,
+      "lat": 4503691.1502,
+      "ias": 40.01,
+      "ilb": 56.41,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Manduria",
+      "provincia": "TA",
+      "lon": 1233899.5915,
+      "lat": 4505697.8697,
+      "ias": 39.92,
+      "ilb": 49.56,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Martina Franca",
+      "provincia": "TA",
+      "lon": 1202024.2988,
+      "lat": 4537241.7505,
+      "ias": 42.65,
+      "ilb": 48.66,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Maruggio",
+      "provincia": "TA",
+      "lon": 1227061.942,
+      "lat": 4498831.3305,
+      "ias": 43.56,
+      "ilb": 58.94,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Massafra",
+      "provincia": "TA",
+      "lon": 1187097.5644,
+      "lat": 4525893.2898,
+      "ias": 40.37,
+      "ilb": 49.02,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Monteiasi",
+      "provincia": "TA",
+      "lon": 1210462.8789,
+      "lat": 4517240.822,
+      "ias": 32.88,
+      "ilb": 30.77,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Montemesola",
+      "provincia": "TA",
+      "lon": 1206155.6306,
+      "lat": 4523943.9758,
+      "ias": 28.38,
+      "ilb": 58.72,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Monteparano",
+      "provincia": "TA",
+      "lon": 1213942.1912,
+      "lat": 4511788.4899,
+      "ias": 36.42,
+      "ilb": 40.3,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Mottola",
+      "provincia": "TA",
+      "lon": 1179130.5769,
+      "lat": 4534269.6377,
+      "ias": 40.96,
+      "ilb": 48.27,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Palagianello",
+      "provincia": "TA",
+      "lon": 1174892.164,
+      "lat": 4521391.553,
+      "ias": 43.88,
+      "ilb": 62.77,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Palagiano",
+      "provincia": "TA",
+      "lon": 1179476.0976,
+      "lat": 4520055.953,
+      "ias": 57.37,
+      "ilb": 39.26,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Pulsano",
+      "provincia": "TA",
+      "lon": 1210583.9826,
+      "lat": 4502756.916,
+      "ias": 33.32,
+      "ilb": 61.53,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Roccaforzata",
+      "provincia": "TA",
+      "lon": 1212977.4561,
+      "lat": 4510325.2535,
+      "ias": 37.45,
+      "ilb": 66.02,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Giorgio Ionico",
+      "provincia": "TA",
+      "lon": 1209761.4871,
+      "lat": 4513481.7189,
+      "ias": 43.26,
+      "ilb": 43.9,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Marzano di San Giuseppe",
+      "provincia": "TA",
+      "lon": 1221774.3806,
+      "lat": 4513033.2278,
+      "ias": 48.38,
+      "ilb": 38.71,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Sava",
+      "provincia": "TA",
+      "lon": 1224823.0924,
+      "lat": 4507040.7209,
+      "ias": 38.14,
+      "ilb": 47.73,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Taranto",
+      "provincia": "TA",
+      "lon": 1204128.0856,
+      "lat": 4512424.5549,
+      "ias": 66.49,
+      "ilb": 53.53,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Torricella",
+      "provincia": "TA",
+      "lon": 1221974.8051,
+      "lat": 4501091.4738,
+      "ias": 18.44,
+      "ilb": 92.98,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Statte",
+      "provincia": "TA",
+      "lon": 1196687.785,
+      "lat": 4521582.3389,
+      "ias": 46.78,
+      "ilb": 41.67,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Brindisi",
+      "provincia": "BR",
+      "lon": 1253298.7308,
+      "lat": 4533290.624,
+      "ias": 36.79,
+      "ilb": 46.48,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Carovigno",
+      "provincia": "BR",
+      "lon": 1235448.5591,
+      "lat": 4542859.0536,
+      "ias": 63.52,
+      "ilb": 59.51,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Ceglie Messapica",
+      "provincia": "BR",
+      "lon": 1220334.7445,
+      "lat": 4534180.3968,
+      "ias": 58.09,
+      "ilb": 62.46,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Cellino San Marco",
+      "provincia": "BR",
+      "lon": 1257925.2703,
+      "lat": 4519988.0599,
+      "ias": 38.33,
+      "ilb": 53.69,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Cisternino",
+      "provincia": "BR",
+      "lon": 1211718.942,
+      "lat": 4545303.4655,
+      "ias": 41.83,
+      "ilb": 71.04,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Erchie",
+      "provincia": "BR",
+      "lon": 1241445.381,
+      "lat": 4511744.3978,
+      "ias": 18.6,
+      "ilb": 26.2,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Fasano",
+      "provincia": "BR",
+      "lon": 1209112.4498,
+      "lat": 4553467.9924,
+      "ias": 53.23,
+      "ilb": 52.91,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Francavilla Fontana",
+      "provincia": "BR",
+      "lon": 1225709.2385,
+      "lat": 4521950.2279,
+      "ias": 47.01,
+      "ilb": 52.68,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Latiano",
+      "provincia": "BR",
+      "lon": 1237216.51,
+      "lat": 4528013.5247,
+      "ias": 33.47,
+      "ilb": 45.65,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Mesagne",
+      "provincia": "BR",
+      "lon": 1246198.2703,
+      "lat": 4524935.6919,
+      "ias": 56.18,
+      "ilb": 52.06,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Oria",
+      "provincia": "BR",
+      "lon": 1234339.3454,
+      "lat": 4518518.747,
+      "ias": 51.01,
+      "ilb": 46.57,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Ostuni",
+      "provincia": "BR",
+      "lon": 1222284.3826,
+      "lat": 4544089.5358,
+      "ias": 52.13,
+      "ilb": 61.84,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "San Donaci",
+      "provincia": "BR",
+      "lon": 1255010.0667,
+      "lat": 4516266.8619,
+      "ias": 35.14,
+      "ilb": 56.53,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Michele Salentino",
+      "provincia": "BR",
+      "lon": 1231055.9592,
+      "lat": 4530970.2496,
+      "ias": 59.85,
+      "ilb": 44.09,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "San Pancrazio Salentino",
+      "provincia": "BR",
+      "lon": 1249122.298,
+      "lat": 4513133.1061,
+      "ias": 36.7,
+      "ilb": 53.52,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Pietro Vernotico",
+      "provincia": "BR",
+      "lon": 1263466.7146,
+      "lat": 4523900.3222,
+      "ias": 44.15,
+      "ilb": 56.6,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Vito dei Normanni",
+      "provincia": "BR",
+      "lon": 1236400.5515,
+      "lat": 4535517.2278,
+      "ias": 41.89,
+      "ilb": 42.19,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Torchiarolo",
+      "provincia": "BR",
+      "lon": 1267580.1231,
+      "lat": 4523323.2984,
+      "ias": 31.25,
+      "ilb": 45.87,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Torre Santa Susanna",
+      "provincia": "BR",
+      "lon": 1242047.4834,
+      "lat": 4518437.3413,
+      "ias": 35.93,
+      "ilb": 32.2,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Villa Castelli",
+      "provincia": "BR",
+      "lon": 1218313.8547,
+      "lat": 4525023.6563,
+      "ias": 49.01,
+      "ilb": 61.36,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Alessano",
+      "provincia": "LE",
+      "lon": 1297952.9483,
+      "lat": 4457544.1817,
+      "ias": 75.62,
+      "ilb": 63.99,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Alezio",
+      "provincia": "LE",
+      "lon": 1273340.1887,
+      "lat": 4472595.7772,
+      "ias": 49.78,
+      "ilb": 58.51,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Alliste",
+      "provincia": "LE",
+      "lon": 1277045.7395,
+      "lat": 4459930.9359,
+      "ias": 58.57,
+      "ilb": 68.33,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Andrano",
+      "provincia": "LE",
+      "lon": 1300346.6995,
+      "lat": 4468039.8742,
+      "ias": 53.52,
+      "ilb": 63.56,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Aradeo",
+      "provincia": "LE",
+      "lon": 1278630.8435,
+      "lat": 4482621.3444,
+      "ias": 81.47,
+      "ilb": 58.1,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Arnesano",
+      "provincia": "LE",
+      "lon": 1271819.5421,
+      "lat": 4505071.9043,
+      "ias": 63.55,
+      "ilb": 51.53,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Bagnolo del Salento",
+      "provincia": "LE",
+      "lon": 1297558.7252,
+      "lat": 4486380.6067,
+      "ias": 60.93,
+      "ilb": 50.54,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Botrugno",
+      "provincia": "LE",
+      "lon": 1294408.6158,
+      "lat": 4475593.9765,
+      "ias": 56.83,
+      "ilb": 66.8,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Calimera",
+      "provincia": "LE",
+      "lon": 1290902.3814,
+      "lat": 4496646.2031,
+      "ias": 63.52,
+      "ilb": 39.96,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Campi Salentina",
+      "provincia": "LE",
+      "lon": 1264214.0367,
+      "lat": 4512445.6549,
+      "ias": 35.49,
+      "ilb": 53.57,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Cannole",
+      "provincia": "LE",
+      "lon": 1300063.4676,
+      "lat": 4488479.0288,
+      "ias": 58.66,
+      "ilb": 53.44,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Carmiano",
+      "provincia": "LE",
+      "lon": 1267939.1295,
+      "lat": 4505230.4537,
+      "ias": 50.16,
+      "ilb": 46.67,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Carpignano Salentino",
+      "provincia": "LE",
+      "lon": 1296174.3344,
+      "lat": 4493126.0704,
+      "ias": 41.52,
+      "ilb": 35.93,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Casarano",
+      "provincia": "LE",
+      "lon": 1283493.8254,
+      "lat": 4470318.176,
+      "ias": 53.83,
+      "ilb": 40.01,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Castri di Lecce",
+      "provincia": "LE",
+      "lon": 1288407.3841,
+      "lat": 4500195.0008,
+      "ias": 37.15,
+      "ilb": 72.4,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Castrignano de' Greci",
+      "provincia": "LE",
+      "lon": 1293088.8953,
+      "lat": 4488700.9219,
+      "ias": 46.01,
+      "ilb": 42.32,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Castrignano del Capo",
+      "provincia": "LE",
+      "lon": 1300553.6873,
+      "lat": 4450019.9598,
+      "ias": 70.21,
+      "ilb": 64.46,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Cavallino",
+      "provincia": "LE",
+      "lon": 1282291.4459,
+      "lat": 4501440.5017,
+      "ias": 67.87,
+      "ilb": 57.74,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Collepasso",
+      "provincia": "LE",
+      "lon": 1282535.9263,
+      "lat": 4476223.4636,
+      "ias": 76.84,
+      "ilb": 75.08,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Copertino",
+      "provincia": "LE",
+      "lon": 1270114.3177,
+      "lat": 4497163.6697,
+      "ias": 52.84,
+      "ilb": 51.83,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Corigliano d'Otranto",
+      "provincia": "LE",
+      "lon": 1288454.9296,
+      "lat": 4486211.7182,
+      "ias": 61.57,
+      "ilb": 56.13,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Corsano",
+      "provincia": "LE",
+      "lon": 1302699.738,
+      "lat": 4457166.9683,
+      "ias": 100,
+      "ilb": 63.62,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Cursi",
+      "provincia": "LE",
+      "lon": 1294503.1261,
+      "lat": 4486492.4788,
+      "ias": 69.98,
+      "ilb": 55.61,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Cutrofiano",
+      "provincia": "LE",
+      "lon": 1284462.5112,
+      "lat": 4480572.7558,
+      "ias": 61.75,
+      "ilb": 54.26,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Diso",
+      "provincia": "LE",
+      "lon": 1302330.3394,
+      "lat": 4470085.9748,
+      "ias": 50.38,
+      "ilb": 38.55,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Gagliano del Capo",
+      "provincia": "LE",
+      "lon": 1302488.0296,
+      "lat": 4452402.2448,
+      "ias": 62.01,
+      "ilb": 59.98,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Galatina",
+      "provincia": "LE",
+      "lon": 1278249.4177,
+      "lat": 4489377.3499,
+      "ias": 60.99,
+      "ilb": 57.36,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Galatone",
+      "provincia": "LE",
+      "lon": 1272690.3142,
+      "lat": 4483407.1125,
+      "ias": 78.18,
+      "ilb": 58.69,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Gallipoli",
+      "provincia": "LE",
+      "lon": 1270654.845,
+      "lat": 4470464.9277,
+      "ias": 43.42,
+      "ilb": 48.48,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Giuggianello",
+      "provincia": "LE",
+      "lon": 1300518.6296,
+      "lat": 4481987.9558,
+      "ias": 52.58,
+      "ilb": 54.98,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Giurdignano",
+      "provincia": "LE",
+      "lon": 1304355.8739,
+      "lat": 4485169.9135,
+      "ias": 23.22,
+      "ilb": 88.77,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Guagnano",
+      "provincia": "LE",
+      "lon": 1257472.5534,
+      "lat": 4511941.0188,
+      "ias": 52.54,
+      "ilb": 44.49,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Lecce",
+      "provincia": "LE",
+      "lon": 1279328.3267,
+      "lat": 4513040.794,
+      "ias": 46.67,
+      "ilb": 49.38,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Lequile",
+      "provincia": "LE",
+      "lon": 1277012.1288,
+      "lat": 4498463.7132,
+      "ias": 36.31,
+      "ilb": 51.65,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Leverano",
+      "provincia": "LE",
+      "lon": 1262978.2245,
+      "lat": 4498815.2624,
+      "ias": 53.83,
+      "ilb": 56.97,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Lizzanello",
+      "provincia": "LE",
+      "lon": 1285198.5493,
+      "lat": 4504463.6321,
+      "ias": 48.18,
+      "ilb": 45.14,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Maglie",
+      "provincia": "LE",
+      "lon": 1292675.0671,
+      "lat": 4482792.6794,
+      "ias": 59.08,
+      "ilb": 58.31,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Martano",
+      "provincia": "LE",
+      "lon": 1291265.4168,
+      "lat": 4492450.1988,
+      "ias": 52.82,
+      "ilb": 40.31,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Matino",
+      "provincia": "LE",
+      "lon": 1278890.6248,
+      "lat": 4470917.0075,
+      "ias": 71.15,
+      "ilb": 41.22,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Melendugno",
+      "provincia": "LE",
+      "lon": 1298063.2664,
+      "lat": 4499806.2088,
+      "ias": 32.74,
+      "ilb": 44.38,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Melissano",
+      "provincia": "LE",
+      "lon": 1279588.5604,
+      "lat": 4465334.9394,
+      "ias": 49.1,
+      "ilb": 55.5,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Melpignano",
+      "provincia": "LE",
+      "lon": 1290887.7313,
+      "lat": 4484704.7487,
+      "ias": 36.05,
+      "ilb": 27.89,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Miggiano",
+      "provincia": "LE",
+      "lon": 1295555.3116,
+      "lat": 4465744.4118,
+      "ias": 70.02,
+      "ilb": 63.91,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Minervino di Lecce",
+      "provincia": "LE",
+      "lon": 1303348.8306,
+      "lat": 4480048.2517,
+      "ias": 51.29,
+      "ilb": 65.52,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Monteroni di Lecce",
+      "provincia": "LE",
+      "lon": 1272809.9662,
+      "lat": 4502740.6283,
+      "ias": 72.35,
+      "ilb": 47.04,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Montesano Salentino",
+      "provincia": "LE",
+      "lon": 1295821.0668,
+      "lat": 4467835.1281,
+      "ias": 59.22,
+      "ilb": 67.02,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Morciano di Leuca",
+      "provincia": "LE",
+      "lon": 1296716.8647,
+      "lat": 4452506.5159,
+      "ias": 78.2,
+      "ilb": 71.84,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Muro Leccese",
+      "provincia": "LE",
+      "lon": 1296580.6772,
+      "lat": 4482111.3398,
+      "ias": 46.57,
+      "ilb": 69.73,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Nardò",
+      "provincia": "LE",
+      "lon": 1262504.2276,
+      "lat": 4492213.6546,
+      "ias": 65.56,
+      "ilb": 53.68,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Neviano",
+      "provincia": "LE",
+      "lon": 1278424.4435,
+      "lat": 4478698.6565,
+      "ias": 94.72,
+      "ilb": 68.75,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Nociglia",
+      "provincia": "LE",
+      "lon": 1295919.735,
+      "lat": 4472819.5602,
+      "ias": 33.38,
+      "ilb": 31.58,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Novoli",
+      "provincia": "LE",
+      "lon": 1268256.5381,
+      "lat": 4508640.5809,
+      "ias": 32.68,
+      "ilb": 50.28,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Ortelle",
+      "provincia": "LE",
+      "lon": 1302933.4277,
+      "lat": 4473209.2857,
+      "ias": 57.81,
+      "ilb": 59.89,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Otranto",
+      "provincia": "LE",
+      "lon": 1306014.9344,
+      "lat": 4488908.8853,
+      "ias": 39.79,
+      "ilb": 64.88,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Palmariggi",
+      "provincia": "LE",
+      "lon": 1300009.4177,
+      "lat": 4484894.2551,
+      "ias": 73.86,
+      "ilb": 56.05,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Parabita",
+      "provincia": "LE",
+      "lon": 1277855.299,
+      "lat": 4474066.3717,
+      "ias": 59.07,
+      "ilb": 59.3,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Patù",
+      "provincia": "LE",
+      "lon": 1298117.214,
+      "lat": 4450506.3642,
+      "ias": 63.79,
+      "ilb": 68.65,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Poggiardo",
+      "provincia": "LE",
+      "lon": 1301060.2499,
+      "lat": 4476848.4411,
+      "ias": 70.46,
+      "ilb": 68.31,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Racale",
+      "provincia": "LE",
+      "lon": 1275097.2809,
+      "lat": 4463002.7664,
+      "ias": 53.74,
+      "ilb": 65.09,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Ruffano",
+      "provincia": "LE",
+      "lon": 1290049.5361,
+      "lat": 4467359.0696,
+      "ias": 34.6,
+      "ilb": 32.02,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Salice Salentino",
+      "provincia": "LE",
+      "lon": 1255598.8901,
+      "lat": 4508024.193,
+      "ias": 39.42,
+      "ilb": 35.28,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Salve",
+      "provincia": "LE",
+      "lon": 1292346.258,
+      "lat": 4452928.882,
+      "ias": 55.57,
+      "ilb": 82.72,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Sanarica",
+      "provincia": "LE",
+      "lon": 1297795.5714,
+      "lat": 4479330.6582,
+      "ias": 50.05,
+      "ilb": 47.34,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "San Cesario di Lecce",
+      "provincia": "LE",
+      "lon": 1279152.9411,
+      "lat": 4502142.2409,
+      "ias": 48.72,
+      "ilb": 84.64,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "San Donato di Lecce",
+      "provincia": "LE",
+      "lon": 1282022.2605,
+      "lat": 4497323.6485,
+      "ias": 45.07,
+      "ilb": 53.42,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Sannicola",
+      "provincia": "LE",
+      "lon": 1271917.9671,
+      "lat": 4477800.05,
+      "ias": 46.88,
+      "ilb": 47.22,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "San Pietro in Lama",
+      "provincia": "LE",
+      "lon": 1274570.746,
+      "lat": 4500486.807,
+      "ias": 71.57,
+      "ilb": 57.84,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Santa Cesarea Terme",
+      "provincia": "LE",
+      "lon": 1306316.457,
+      "lat": 4476722.8224,
+      "ias": 39.86,
+      "ilb": 89.31,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Scorrano",
+      "provincia": "LE",
+      "lon": 1291657.5129,
+      "lat": 4477627.6466,
+      "ias": 39.37,
+      "ilb": 53.23,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Seclì",
+      "provincia": "LE",
+      "lon": 1276406.5401,
+      "lat": 4481837.8684,
+      "ias": 71.03,
+      "ilb": 79.8,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Sogliano Cavour",
+      "provincia": "LE",
+      "lon": 1284302.6945,
+      "lat": 4484920.6709,
+      "ias": 67.76,
+      "ilb": 77.54,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Soleto",
+      "provincia": "LE",
+      "lon": 1283373.3467,
+      "lat": 4490535.6249,
+      "ias": 40.43,
+      "ilb": 50.23,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Specchia",
+      "provincia": "LE",
+      "lon": 1294181.7578,
+      "lat": 4462840.7394,
+      "ias": 64.54,
+      "ilb": 59.54,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Spongano",
+      "provincia": "LE",
+      "lon": 1299279.8168,
+      "lat": 4471585.2134,
+      "ias": 66.85,
+      "ilb": 74.12,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Squinzano",
+      "provincia": "LE",
+      "lon": 1267162.4854,
+      "lat": 4518317.0654,
+      "ias": 43.7,
+      "ilb": 35.99,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Sternatia",
+      "provincia": "LE",
+      "lon": 1285179.6264,
+      "lat": 4493901.7413,
+      "ias": 38.41,
+      "ilb": 34.47,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Supersano",
+      "provincia": "LE",
+      "lon": 1289468.2402,
+      "lat": 4472699.1741,
+      "ias": 39.44,
+      "ilb": 65.69,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Surano",
+      "provincia": "LE",
+      "lon": 1297210.4824,
+      "lat": 4472099.5278,
+      "ias": 36.06,
+      "ilb": 88.51,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Surbo",
+      "provincia": "LE",
+      "lon": 1275423.587,
+      "lat": 4513907.0869,
+      "ias": 52.65,
+      "ilb": 40.34,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Taurisano",
+      "provincia": "LE",
+      "lon": 1288015.7435,
+      "lat": 4463249.1162,
+      "ias": 49.1,
+      "ilb": 36.7,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Taviano",
+      "provincia": "LE",
+      "lon": 1274929.2855,
+      "lat": 4466161.0415,
+      "ias": 66.61,
+      "ilb": 67.05,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Tiggiano",
+      "provincia": "LE",
+      "lon": 1301281.7069,
+      "lat": 4459230.0513,
+      "ias": 65.37,
+      "ilb": 67.15,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Andria",
+      "provincia": "BT",
+      "lon": 1107281.4824,
+      "lat": 4581522.3224,
+      "ias": 56.41,
+      "ilb": 47.92,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Barletta",
+      "provincia": "BT",
+      "lon": 1104443.0768,
+      "lat": 4596039.2021,
+      "ias": 42,
+      "ilb": 58.56,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Bisceglie",
+      "provincia": "BT",
+      "lon": 1127786.7873,
+      "lat": 4588631.866,
+      "ias": 56.19,
+      "ilb": 46.95,
+      "cluster": "High-High"
+    },
+    {
+      "comune": "Canosa di Puglia",
+      "provincia": "BT",
+      "lon": 1088680.1306,
+      "lat": 4583663.1817,
+      "ias": 40.25,
+      "ilb": 75.69,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Margherita di Savoia",
+      "provincia": "BT",
+      "lon": 1096048.9334,
+      "lat": 4605138.7549,
+      "ias": 63.27,
+      "ilb": 58.04,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Minervino Murge",
+      "provincia": "BT",
+      "lon": 1094881.5161,
+      "lat": 4571940.6174,
+      "ias": 36.19,
+      "ilb": 64.99,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "San Ferdinando di Puglia",
+      "provincia": "BT",
+      "lon": 1089855.5575,
+      "lat": 4594533.8988,
+      "ias": 57.14,
+      "ilb": 59.08,
+      "cluster": "High-Low"
+    },
+    {
+      "comune": "Spinazzola",
+      "provincia": "BT",
+      "lon": 1100436.1843,
+      "lat": 4559647.9984,
+      "ias": 33.48,
+      "ilb": 44.48,
+      "cluster": "Low-High"
+    },
+    {
+      "comune": "Trani",
+      "provincia": "BT",
+      "lon": 1119443.2045,
+      "lat": 4591712.1877,
+      "ias": 34.64,
+      "ilb": 45.28,
+      "cluster": "Low-Low"
+    },
+    {
+      "comune": "Trinitapoli",
+      "provincia": "BT",
+      "lon": 1091019.0412,
+      "lat": 4601986.846,
+      "ias": 35.8,
+      "ilb": 43.61,
+      "cluster": "Low-Low"
+    }
+  ]
+}

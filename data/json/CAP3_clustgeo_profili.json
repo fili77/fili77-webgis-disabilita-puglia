@@ -1,0 +1,38 @@
+[
+  {
+    "CLUSTER_CLUSTGEO": 2,
+    "Cluster_Label": "Cluster 2 - Alta intensità",
+    "N_comuni": 4,
+    "Percentuale": 3,
+    "Tasso_totale": 47.13,
+    "DS": 20.95,
+    "Tasso_DOM": 1.49,
+    "Tasso_TER": 45.64,
+    "Pop_media": 2418,
+    "Rapporto_DOM_TER": 0.03
+  },
+  {
+    "CLUSTER_CLUSTGEO": 3,
+    "Cluster_Label": "Cluster 3 - Modello Salento",
+    "N_comuni": 51,
+    "Percentuale": 38.3,
+    "Tasso_totale": 12.57,
+    "DS": 10.3,
+    "Tasso_DOM": 7.76,
+    "Tasso_TER": 4.81,
+    "Pop_media": 12083,
+    "Rapporto_DOM_TER": 1.61
+  },
+  {
+    "CLUSTER_CLUSTGEO": 1,
+    "Cluster_Label": "Cluster 1 - Bassa intensità",
+    "N_comuni": 78,
+    "Percentuale": 58.6,
+    "Tasso_totale": 6.65,
+    "DS": 5.11,
+    "Tasso_DOM": 3.12,
+    "Tasso_TER": 3.52,
+    "Pop_media": 33505,
+    "Rapporto_DOM_TER": 0.89
+  }
+]
